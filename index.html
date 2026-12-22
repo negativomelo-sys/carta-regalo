@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Una sorpresa para vos</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Parisienne&family=Nunito:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<main>
+  <section id="inicio">
+    <h1>Tengo algo para vos</h1>
+    <p>Lo preparé pensando en vos.</p>
+    <button id="abrir">Tocá para ver tu sorpresa</button>
+  </section>
+  <section id="final" hidden>
+    <h1 id="titulo"></h1>
+    <div id="fotos" aria-label="Carrusel de fotos"></div>
+    <div id="controles">
+      <button class="flecha" id="antes" aria-label="Foto anterior">‹</button>
+      <span id="pista">Tocá la foto para darla vuelta</span>
+      <button class="flecha" id="despues" aria-label="Foto siguiente">›</button>
+    </div>
+    <p id="mensaje"></p>
+    <a id="bajar" href="#nivel">Deslizá hacia abajo, hay un juego ↓</a>
+    <button id="otra">Ver las flores otra vez</button>
+  </section>
+</main>
+<div id="nivel" hidden>
+  <h2>Nuestro viaje</h2>
+  <div id="pantalla">
+    <canvas id="juego" width="200" height="200" aria-label="Jueguito de nuestro viaje"></canvas>
+    <p id="dialogo" aria-live="polite"></p>
+    <button id="comenzar">Comenzar</button>
+    <button id="saltar" hidden>Saltar intro</button>
+  </div>
+  <div id="mandos">
+    <div><button id="izq" aria-label="Izquierda">◀</button><button id="der" aria-label="Derecha">▶</button></div>
+    <div><button id="brinco" aria-label="Saltar">▲</button><button id="accion" aria-label="Abrazar">♥</button></div>
+  </div>
+</div>
+<section id="cartel" hidden>
+  <h2>Una última pregunta</h2>
+  <canvas id="lienzo-cartel" width="400" height="400" role="img"></canvas>
+  <button id="boton-cartel" type="button"></button>
+  <div id="respuestas-cartel" hidden>
+    <button id="btn-si" type="button">Sí ♥</button>
+    <button id="btn-no" type="button">No</button>
+  </div>
+  <p id="respuesta-msg" aria-live="polite"></p>
+</section>
+<canvas id="lienzo" aria-hidden="true"></canvas>
+<script src="script.js"></script>
+<script src="juego.js"></script>
+<script src="cartel.js"></script>
+<script src="letra.js"></script>
+<script src="cancion.js"></script>
+<script src="puzzle.js"></script>
+</body>
+</html>
